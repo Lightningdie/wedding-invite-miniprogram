@@ -1,13 +1,8 @@
 # 💒 婚礼邀请函 · Amour・爱意佳期
 
-<p align="center">
-  <img src="./firstpage.jpg" width="32%" alt="邀请函封面"/>
-&nbsp;
-  <img src="./secondpage.jpg" width="32%" alt="邀请函内页"/>
-</p>
-
 一套完整的电子婚礼请柬解决方案:8 页横向翻书邀请函 + 婚礼后台管理系统,基于**微信原生小程序 + 微信云开发**构建,无需自建服务器。
 
+- Demo Link：#小程序://余生共赴/1rxFqLcW7AWqESk
 ## ✨ 功能特性
 
 ### 📖 邀请函(8 页横向翻书)
