@@ -2,7 +2,10 @@
 
 一套完整的电子婚礼请柬解决方案:8 页横向翻书邀请函 + 婚礼后台管理系统,基于**微信原生小程序 + 微信云开发**构建,无需自建服务器。
 
-- Demo Link：#小程序://余生共赴/1rxFqLcW7AWqESk
+<img width="414" height="780" alt="image" src="https://github.com/user-attachments/assets/b4b2f9fa-f53b-4552-bafd-8528a82b2322" />
+<img width="414" height="780" alt="image" src="https://github.com/user-attachments/assets/d9591ce0-6b63-4359-a481-5693e4475909" />
+<img width="414" height="780" alt="image" src="https://github.com/user-attachments/assets/83a6090f-a3a1-4662-98c1-982a6306d23e" />
+
 ## ✨ 功能特性
 
 ### 📖 邀请函(8 页横向翻书)
