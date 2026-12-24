@@ -1,7 +1,5 @@
 # 💒 婚礼邀请函 · Amour・爱意佳期
 
-> 刘浩宇 & 张婧怡 · 2026.09.29 · 微信小程序
-
 <p align="center">
   <img src="./firstpage.jpg" width="32%" alt="邀请函封面"/>
 &nbsp;
@@ -56,7 +54,6 @@
 | 资源 | 链接 |
 |---|---|
 | 📦 GitHub 仓库 | [github.com/Lightningdie/wedding-invite-miniprogram](https://github.com/Lightningdie/wedding-invite-miniprogram) |
-| 🖼 相册资源(CDN 示例) | [cloud1-d1gknvmit778344ba-1327805972.tcloudbaseapp.com/images/photoes/1.jpg](https://cloud1-d1gknvmit778344ba-1327805972.tcloudbaseapp.com/images/photoes/1.jpg) |
 | 🎵 背景音乐(CDN) | [cloud1-d1gknvmit778344ba-1327805972.tcloudbaseapp.com/music/bgm.mp3](https://cloud1-d1gknvmit778344ba-1327805972.tcloudbaseapp.com/music/bgm.mp3) |
 
 > 小程序本体需在**微信客户端**中体验(开发者工具预览/真机调试);CDN 链接可直接在浏览器打开验证。
